@@ -1,0 +1,41 @@
+.inside-wrapper {
+    position: relative; /* position context for the absolute svg */
+    display: flex;
+    border: 3px solid #ccc;
+    width:fit-content;
+    height: 40px;
+    border-radius: 5px;
+    /* keep a small vertical padding so input has breathing room */
+    padding: 4px 6px;
+    background: #fff;    
+    margin-left: 280px;
+}
+.inside-wrapper svg {
+    position: absolute;
+    left: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 18px;
+    height: 18px;
+    pointer-events: none; /* allow clicks to focus the input */
+    fill: #6b6b6b;
+}
+
+.inside-wrapper .icon-input {
+    border: none;
+    outline: none;
+    font-size: 14px;
+    /* give room for the icon on the left */
+    padding: 6px 8px 6px 36px;
+    background: transparent;
+}
+
+.inside-wrapper .icon-input::placeholder {
+    color: #9a9a9a;
+}
+
+.inside-wrapper .icon-input:focus + svg,
+.inside-wrapper .icon-input:focus {
+    /* subtle focus effect on the wrapper */
+    box-shadow: 0 0 0 2px rgba(33,150,243,0.12);
+}
